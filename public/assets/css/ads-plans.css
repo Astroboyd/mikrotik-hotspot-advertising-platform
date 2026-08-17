@@ -1,0 +1,199 @@
+.activation-section {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.activation-video-card {
+    width: min(100%, 720px);
+    margin: 0 auto 18px;
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 14px 34px rgba(0,0,0,.2);
+}
+
+.activation-video {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    background: #000;
+}
+
+.activation-timer {
+    font-weight: 700;
+    color: #374151;
+    margin-bottom: 5px;
+}
+
+.ad-pill {
+    position: absolute;
+    top: 10px;
+    z-index: 5;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: .72rem;
+    font-weight: 800;
+    box-shadow: 0 2px 6px rgba(0,0,0,.25);
+}
+
+.ad-pill-left {
+    left: 10px;
+    max-width: 70%;
+    color: #fff;
+    background: rgba(0,0,0,.72);
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.ad-pill-right {
+    right: 10px;
+    color: #111827;
+    background: #bef264;
+}
+
+.ad-progress {
+    background: #e5e7eb;
+    height: 9px;
+    border-radius: 999px;
+    margin: 15px 0 20px;
+    overflow: hidden;
+}
+
+.ad-progress-fill {
+    background: #0066cc;
+    width: 0%;
+    height: 100%;
+    transition: width .2s linear;
+}
+
+.connection-note {
+    font-size: .85rem;
+    color: #6b7280;
+    margin-top: 20px;
+    line-height: 1.45;
+    text-align: left;
+    background: #f9fafb;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #f3f4f6;
+}
+
+.ads-section {
+    margin-top: 30px;
+}
+
+.ads-section-title {
+    font-size: .96rem;
+    color: #4b5563;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    margin: 0 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.landing-ads-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.landing-ad-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,.06);
+}
+
+.landing-ad-card.premium {
+    border-color: #bef264;
+    box-shadow: 0 8px 24px rgba(132,204,22,.18);
+}
+
+.landing-ad-card.plus {
+    border-color: #bbf7d0;
+}
+
+.landing-ad-media-wrap {
+    position: relative;
+    background: #f3f4f6;
+}
+
+.landing-ad-media {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16/10;
+    object-fit: cover;
+    background: #111827;
+}
+
+.slot-plan-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 4;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: .68rem;
+    font-weight: 800;
+    background: rgba(17,24,39,.82);
+    color: #fff;
+}
+
+.landing-ad-footer {
+    padding: 10px;
+    text-align: left;
+}
+
+.landing-ad-footer strong {
+    display: block;
+    color: #111827;
+    font-size: .88rem;
+    line-height: 1.2;
+    margin-bottom: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.landing-ad-footer span {
+    display: block;
+    color: #6b7280;
+    font-size: .78rem;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.empty-ad-box {
+    min-height: 220px;
+    display: grid;
+    place-items: center;
+    background: #f3f4f6;
+    color: #6b7280;
+    padding: 24px;
+    text-align: center;
+}
+
+.portal-help-text {
+    font-size: .78rem;
+    color: #9ca3af;
+    margin-top: 18px;
+    line-height: 1.4;
+}
+
+@media (max-width: 560px) {
+    .landing-ads-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .activation-video-card {
+        border-radius: 12px;
+    }
+}

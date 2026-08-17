@@ -1,0 +1,198 @@
+.topbar-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.business-list {
+    display: grid;
+    gap: 24px;
+}
+
+.business-card {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(8, 18, 20, 0.68);
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.20);
+}
+
+.business-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    align-items: flex-start;
+    margin-bottom: 18px;
+}
+
+.business-header h3 {
+    margin: 4px 0 6px;
+    font-size: 1.45rem;
+}
+
+.business-header p {
+    margin: 0;
+    opacity: 0.78;
+}
+
+.business-label {
+    display: inline-block;
+    font-size: 0.78rem;
+    opacity: 0.72;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.business-stats {
+    margin-bottom: 16px;
+}
+
+.business-warning {
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: rgba(255, 193, 7, 0.12);
+    border: 1px solid rgba(255, 193, 7, 0.22);
+    color: #ffe5a0;
+    margin-bottom: 16px;
+    font-size: 0.92rem;
+}
+
+.business-actions,
+.campaign-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.inline-renew-form {
+    display: flex;
+    gap: 8px;
+    align-items: end;
+    flex-wrap: wrap;
+}
+
+.inline-renew-form label {
+    min-width: 82px;
+    margin: 0;
+}
+
+.inline-renew-form input[type="number"] {
+    max-width: 90px;
+}
+
+.small-button,
+.small-link {
+    padding: 10px 14px !important;
+    font-size: 0.9rem !important;
+    min-height: auto !important;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.business-edit,
+.campaign-edit {
+    margin-top: 16px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    padding: 12px 14px;
+}
+
+.business-edit summary,
+.campaign-edit summary {
+    cursor: pointer;
+    font-weight: 700;
+    opacity: 0.9;
+}
+
+.edit-form {
+    margin-top: 16px;
+}
+
+.compact-grid {
+    gap: 14px !important;
+}
+
+.nested-campaigns {
+    margin-top: 18px;
+    display: grid;
+    gap: 16px;
+}
+
+.compact-campaign-card {
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 18px;
+}
+
+.compact-campaign-card .media-preview {
+    min-height: 170px;
+}
+
+.compact-campaign-card .campaign-info {
+    min-width: 0;
+}
+
+.media-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 9px;
+    margin-left: 6px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.86);
+}
+
+.file-box input[type="file"] {
+    padding: 18px;
+    border: 1px dashed rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    background: rgba(0, 0, 0, 0.12);
+}
+
+.form-grid label small,
+.plan-help {
+    display: block;
+    margin-top: 6px;
+    opacity: 0.7;
+    font-size: 0.82rem;
+    line-height: 1.35;
+}
+
+.secondary-button.small-link {
+    color: inherit;
+}
+
+@media (max-width: 900px) {
+    .business-header {
+        flex-direction: column;
+    }
+
+    .business-actions,
+    .campaign-actions,
+    .topbar-actions {
+        align-items: stretch;
+    }
+
+    .business-actions > *,
+    .campaign-actions > *,
+    .topbar-actions > * {
+        width: 100%;
+    }
+
+    .inline-renew-form {
+        width: 100%;
+    }
+
+    .inline-renew-form button,
+    .inline-renew-form label {
+        flex: 1;
+    }
+}

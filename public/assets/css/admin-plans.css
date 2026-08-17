@@ -1,0 +1,82 @@
+.plan-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.plan-help {
+    display: block;
+    font-size: .78rem;
+    color: #64748b;
+    margin-top: 6px;
+    line-height: 1.35;
+}
+
+.plan-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 9px;
+    border-radius: 999px;
+    font-size: .72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+}
+
+.plan-premium {
+    color: #111827;
+    background: #fde68a;
+}
+
+.plan-plus {
+    color: #064e3b;
+    background: #bbf7d0;
+}
+
+.plan-basic {
+    color: #334155;
+    background: #e2e8f0;
+}
+
+.media-badge {
+    display: inline-flex;
+    padding: 5px 9px;
+    border-radius: 999px;
+    font-size: .72rem;
+    font-weight: 800;
+    background: #eff6ff;
+    color: #1d4ed8;
+    margin-left: 6px;
+}
+
+.media-preview {
+    width: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #0f172a;
+    min-height: 180px;
+    display: grid;
+    place-items: center;
+}
+
+.media-preview video,
+.media-preview img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+}
+
+.form-note {
+    margin-top: 10px;
+    font-size: .82rem;
+    color: #64748b;
+    line-height: 1.45;
+}
+
+@media (max-width: 860px) {
+    .plan-row {
+        grid-template-columns: 1fr;
+    }
+}
